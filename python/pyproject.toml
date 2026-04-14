@@ -69,7 +69,7 @@ dev = [
   "ruff>=0.15.5",
 ]
 test = [
-  "pytest>=8.4.1",
+  "pytest>=9.0.3",
   "pytest-asyncio>=1.0.0",
   "pytest-benchmark>=5.1.0",
   "pytest-cov>=6.3.0",
